@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #17233c;
+}
+
+header {
+    background: #101d35;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 span, footer span {
+    color: #36d6bd;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #36d6bd;
+}
+
+button, .main-btn {
+    background: #10a995;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button:hover, .main-btn:hover {
+    background: #087f72;
+}
+
+.hero {
+    background: #101d35;
+    color: white;
+    min-height: 390px;
+    padding: 70px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.tagline {
+    color: #36d6bd;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #36d6bd;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.hero-card {
+    background: #1b2c4b;
+    padding: 35px;
+    border-radius: 18px;
+    max-width: 300px;
+    border: 1px solid #38516e;
+}
+
+.hero-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.section {
+    padding: 65px 8%;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section > p {
+    color: #68758a;
+    margin-bottom: 25px;
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+input, select, textarea {
+    padding: 13px;
+    border: 1px solid #d5dce6;
+    border-radius: 8px;
+    width: 100%;
+    background: white;
+}
+
+.filters input {
+    flex: 2;
+    min-width: 180px;
+}
+
+.filters select {
+    flex: 1;
+    min-width: 140px;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.item-card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #15233b12;
+}
+
+.item-card h3 {
+    margin: 12px 0;
+}
+
+.item-card p {
+    color: #657187;
+    margin: 8px 0;
+}
+
+.item-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.item-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #e0f7f2;
+    color: #087f72;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    box-shadow: 0 5px 20px #15233b12;
+}
+
+form h3 {
+    margin-bottom: 8px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.report-section {
+    background: #eaf2f6;
+}
+
+.report-section form {
+    max-width: 600px;
+}
+
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+#dashboard h3 {
+    margin-top: 30px;
+}
+
+#adminPanel {
+    margin-top: 35px;
+}
+
+footer {
+    background: #101d35;
+    color: white;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+footer p {
+    margin-top: 12px;
+    color: #c2cddd;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    margin: 20px 0 30px;
+}
+
+.stats-grid .item-card {
+    text-align: center;
+}
+
+.stats-grid .item-card h3 {
+    font-size: 28px;
+    color: #18a999;
+}
+
+#adminPanel {
+    margin-top: 35px;
+}
+
+#adminPanel h3 {
+    margin-top: 25px;
+}
