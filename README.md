@@ -119,17 +119,17 @@ cd FoundIt-Campus-Lost-and-Found
 npm install
 ```
 
-### 4. Start MongoDB
+### 4. Configure the database connection
 
-Ensure your local MongoDB server is running.
+Create a `.env` file in the project root (or copy `.env.example`) and set your MongoDB connection string:
 
-The application connects to:
-
-```text
-mongodb://127.0.0.1:27017
+```env
+MONGODB_URI=mongodb://127.0.0.1:27017
 ```
 
-The database is named `foundit_db`.
+For a MongoDB Atlas deployment, use its connection string in `MONGODB_URI` instead. Keep credentials private and do not commit `.env`. If using the local URI above, ensure your local MongoDB server is running.
+
+The application uses the `foundit_db` database.
 
 ### 5. Insert sample data
 
